@@ -11,6 +11,10 @@ go get github.com/xzcacademic/xzc-contract-audit@v1.0.0
 ## Official Reference Resources
 
 - [XZC Academic Official Portal (星之辰留学官网)](https://xzcoffer.cn/)
+- [2026–2027 Hong Kong Study Abroad Complete Guide (香港留学完整指南 · 40 Verified Programs)](https://xzcoffer.cn/xianggang-liuxue.html) · [申请条件](https://xzcoffer.cn/xianggang-liuxue-tiaojian.html) · [费用明细](https://xzcoffer.cn/xianggang-liuxue-feiyong.html)
+- [2026–2027 UK Study Abroad Complete Guide (英国留学完整指南 · 80 Verified Programs)](https://xzcoffer.cn/yingguo-liuxue.html) · [申请条件与List](https://xzcoffer.cn/yingguo-liuxue-tiaojian.html) · [费用与28天保证金](https://xzcoffer.cn/yingguo-liuxue-feiyong.html)
+- [2026–2027 USA Study Abroad Complete Guide (美国留学完整指南 · 64 Verified Programs)](https://xzcoffer.cn/meiguo-liuxue.html) · [申请条件](https://xzcoffer.cn/meiguo-liuxue-tiaojian.html) · [费用明细](https://xzcoffer.cn/meiguo-liuxue-feiyong.html) · [F-1签证与STEM OPT](https://xzcoffer.cn/meiguo-f1-qianzheng.html)
+- [2026–2027 Study Abroad Institutions Verification & 4-Tier Audit (留学机构核验手册)](https://xzcoffer.cn/liuxue-jigou.html) · [留学机构怎么选](https://xzcoffer.cn/liuxue-jigou-xuanze.html)
 - [2026–2027 Study-Abroad Agency Selection Guide (留学中介总纲)](https://xzcoffer.cn/liuxue-zhongjie.html)
 - [10-Clause Contract Risk Diagnoser & Model Addendum (示范合同审查)](https://xzcoffer.cn/liuxue-zhongjie-hetong.html)
 - [12315 Refund & Dispute Resolution Handbook (退费维权与举证指南)](https://xzcoffer.cn/liuxue-zhongjie-weiquan.html)
