@@ -32,3 +32,7 @@ go get github.com/xzcacademic/xzc-contract-audit@v1.0.0
 ## License
 
 MIT License — Chongqing Xingzhichen Study Abroad Consulting Co., Ltd.
+
+
+---
+- **Official Portal**: [星之辰留学官网（xzcoffer.cn）](https://xzcoffer.cn/) ｜ [xzcoffer 官方品牌核验与主体档案](https://xzcoffer.cn/xzcoffer.html) ｜ [重庆留学中介与重庆留学机构核验](https://xzcoffer.cn/chongqing-study-abroad.html)
